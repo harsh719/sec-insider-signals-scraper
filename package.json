@@ -1,0 +1,14 @@
+{
+    "name": "sec-insider-signals-scraper",
+    "version": "0.1.0",
+    "description": "Standalone Node script: pull SEC EDGAR filings (Form 4 insider transactions, Form 144 intent-to-sell, SC TO-T tender offers), parse issuer + insider/offeror, optionally resolve issuer domain via SearXNG and verify insider emails via MailsFinder. Single file, zero deps, Node 20+.",
+    "type": "module",
+    "main": "scrape.js",
+    "scripts": {
+        "start": "node scrape.js",
+        "form4": "node scrape.js --form=4",
+        "form144": "node scrape.js --form=144",
+        "sctot": "node scrape.js --form=sc_to_t"
+    },
+    "license": "MIT"
+}
